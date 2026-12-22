@@ -1,0 +1,24 @@
+MJ STORE TEMPLATE LICENCE (Single Project Licence)
+==================================================
+
+This template was purchased from MJ Store. This licence is granted to the buyer named on the order.
+
+YOU MAY
+- Use this template to build ONE website for yourself or for ONE client.
+- Edit, restyle and change the code, text and images as much as you like.
+- Use the finished website for commercial purposes.
+- Keep using the website forever; the licence does not expire.
+
+YOU MAY NOT
+- Resell, share, give away or upload this template (edited or unedited) as a template,
+  theme or downloadable file, on any marketplace or website.
+- Use the template for more than one end website without buying another licence.
+- Claim that you created the original template design.
+
+THIRD-PARTY PARTS
+- Font Awesome Free icons: see assets/fontawesome/LICENSE.txt (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT).
+- Google Fonts are loaded from fonts.googleapis.com under the SIL Open Font License.
+- Sample text, names, phone numbers and addresses are fictional placeholders. Replace them before publishing.
+
+The template is provided "as is". MJ Store is not responsible for how the finished website is used.
+For licence questions, contact MJ Store support from your account dashboard.
